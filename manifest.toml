@@ -16,7 +16,7 @@ license = "MIT"
 code = "https://github.com/mikespub-org/rvolz-BicBucStriim"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
@@ -59,10 +59,10 @@ ram.runtime = "50M"
 
     [resources.apt]
     packages = [
-        "php8.4-gd",
-        "php8.4-intl",
-        "php8.4-xml",
-        "php8.4-sqlite3",
-        "php8.4-mbstring",
-        "php8.4-apcu",
+        "php8.5-gd",
+        "php8.5-intl",
+        "php8.5-xml",
+        "php8.5-sqlite3",
+        "php8.5-mbstring",
+        "php8.5-apcu",
     ]
